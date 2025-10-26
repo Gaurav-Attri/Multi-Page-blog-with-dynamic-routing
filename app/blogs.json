@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "My First Blog Post",
+    "content": "This is the content of my first blog post.",
+    "date": "October 25, 2025"
+  },
+  {
+    "id": 2,
+    "title": "Another Day, Another Post",
+    "content": "Here's some more content for another blog post.",
+    "date": "March 14, 2023"
+  },
+  {
+    "id": 3,
+    "title": "Understanding Dynamic Routing",
+    "content": "Dynamic routing allows for more flexible URL structures.",
+    "date": "July 2, 2021"
+  },
+  {
+    "id": 4,
+    "title": "Next.js is Awesome",
+    "content": "Next.js makes building React applications easier with server-side rendering and static site generation.",
+    "date": "November 11, 2024"
+  },
+  {
+    "id": 5,
+    "title": "Tailwind CSS for Rapid UI Development",
+    "content": "Tailwind CSS is a utility-first CSS framework that helps in building custom designs quickly.",
+    "date": "January 9, 2022"
+  },
+  {
+    "id": 6,
+    "title": "Deploying Your Next.js App",
+    "content": "Learn how to deploy your Next.js application to various hosting providers.",
+    "date": "August 30, 2020"
+  }
+]
